@@ -1,0 +1,49 @@
+{
+  "lgbm": {
+    "objective": "huber",
+    "learning_rate": 0.016862961215093435,
+    "num_leaves": 34,
+    "min_child_samples": 26,
+    "subsample": 0.6201196979064223,
+    "colsample_bytree": 0.6992427105886352,
+    "reg_alpha": 0.02750060626643199,
+    "reg_lambda": 1.118583883447754,
+    "alpha": 0.12836591104755196
+  },
+  "lgbm_alt": {
+    "objective": "regression",
+    "learning_rate": 0.016862961215093435,
+    "num_leaves": 34,
+    "min_child_samples": 26,
+    "subsample": 0.6201196979064223,
+    "colsample_bytree": 0.6992427105886352,
+    "reg_alpha": 0.02750060626643199,
+    "reg_lambda": 1.118583883447754
+  },
+  "xgb": {
+    "learning_rate": 0.020860673091875115,
+    "max_depth": 5,
+    "min_child_weight": 2.258310146816722,
+    "subsample": 0.7754840356520379,
+    "colsample_bytree": 0.4332276805313584,
+    "reg_alpha": 0.031051445464402527,
+    "reg_lambda": 8.696010703271877,
+    "gamma": 0.001057892845311402
+  },
+  "catboost": {
+    "learning_rate": 0.020770047512515034,
+    "depth": 7,
+    "l2_leaf_reg": 2.171103454376614,
+    "random_strength": 1.2028643765567955,
+    "bagging_temperature": 0.46756661413411643,
+    "rsm": 0.7600340105889054
+  },
+  "v4_nested_oof_mape": 8.1672,
+  "v4_single_mapes": {
+    "TabICLv2_clean_V4": 8.5102,
+    "CB_Optuna_V4": 8.5615,
+    "LGBM_Optuna_V4": 8.6109,
+    "LGBM_Alt_V4": 8.6805,
+    "XGB_Optuna_V4": 8.6724
+  }
+}

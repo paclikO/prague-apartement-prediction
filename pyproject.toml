@@ -1,0 +1,21 @@
+[project]
+name = "prague-apartment-price-prediction"
+version = "1.0.0"
+description = "Zero-leakage 3-Paradigm All-E5 ensemble (Multi-Kernel SVR + TabICLv2 + Dual-Tower PyTorch ResNet/TabM) for Prague apartment price prediction."
+readme = "METHODOLOGY.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "catboost>=1.2.10",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "optuna>=5.1.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=6.3.0",
+    "tabicl>=2.2.1",
+    "torch>=2.10.0",
+    "xgboost>=3.4.1",
+]

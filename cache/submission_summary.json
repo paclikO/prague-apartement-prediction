@@ -1,0 +1,16 @@
+{
+  "version": "Lean3Paradigm_AllE5_10Fold",
+  "n_splits": 10,
+  "nested_oof_mape": 7.5945,
+  "c": 0.991967,
+  "weights": {
+    "SVR_MKL_v3_E5": 0.487,
+    "TabICLv2_clean_E5": 0.3558,
+    "PyTorch_DualTower_E5": 0.1572
+  },
+  "single_model_oof": {
+    "SVR_MKL_v3_E5": 7.8122,
+    "TabICLv2_clean_E5": 8.1078,
+    "PyTorch_DualTower_E5": 8.2694
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "OLS_Engineered_Pruned": {
+    "view": "med",
+    "top_k": 140,
+    "max_corr": 0.9157714784869008
+  },
+  "OLS_PostLasso": {
+    "lasso_alpha": 0.0039013404108082304,
+    "max_corr": 0.9182037543478195
+  },
+  "Ridge_Engineered_Inter": {
+    "alpha": 1756.2233772692095
+  },
+  "Ridge_Full_Text_Inter": {
+    "alpha": 5.340208356657594,
+    "tab_scale": 0.05740063418996105
+  },
+  "Lasso_Engineered_Inter": {
+    "alpha": 0.0016249400774386315
+  },
+  "ElasticNet_Eng_Inter": {
+    "alpha": 0.005519038422841815,
+    "l1_ratio": 0.3096519745084456
+  },
+  "Huber_Eng_Inter": {
+    "alpha": 12442.342824245185,
+    "epsilon": 1.4218535370791372,
+    "use_lasso_screen": false
+  }
+}

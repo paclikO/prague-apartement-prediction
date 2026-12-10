@@ -1,0 +1,15 @@
+# Python / uv environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Large binary caches (keep tiny JSON configs & summaries!)
+cache/*
+!cache/*.json
+
+# OS / IDE / Jupyter clutter
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
